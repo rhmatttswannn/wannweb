@@ -6,7 +6,7 @@ import './App.css'
 
 const Universe = lazy(() => import('./Universe'))
 const zones = [
-  { name: 'Home', label: '01 / MAIN IDENTITY', title: 'Building beyond\nthe screen.', description: 'Saya Wann. Web Developer & IoT Engineer. Menjembatani pengalaman digital dengan dunia fisik, satu ide pada satu waktu.', tags: ['WEB DEVELOPMENT', 'IoT ENGINEERING'] },
+  { name: 'Home', label: '01 / MAIN IDENTITY', title: 'Building beyond\nthe screen.', description: 'Saya Rohmat Setiawan. Web Developer & IoT Engineer. Menjembatani pengalaman digital dengan dunia fisik, satu ide pada satu waktu.', tags: ['WEB DEVELOPMENT', 'IoT ENGINEERING'] },
   { name: 'About', label: '02 / WEB DEVELOPMENT', title: 'Digital ideas.\nReal possibilities.', description: 'Ruang personal untuk mengeksplorasi antarmuka web, sistem informasi, dan koneksi antara software dengan perangkat. Pilih sebuah zona untuk mengenal dunia ini lebih dekat.', tags: ['INTERFACE', 'APPLICATION', 'CONNECTED SYSTEMS'] },
   { name: 'Projects', label: '03 / PROJECT SHOWCASE', title: 'Technology\nwith purpose.', description: 'Dekati objek untuk menjelajahi representasi NAMBASO, Smart ATS-AMF, dan Medical Waste Monitoring.', tags: ['SELECT AN EXHIBIT'] },
   { name: 'Skills', label: '04 / IoT ENGINEERING', title: 'From code\nto connection.', description: 'Eksplorasi teknologi yang menghubungkan aplikasi web, mikrokontroler, sensor, serta monitoring perangkat dalam satu pengalaman.', tags: ['WEB SYSTEMS', 'ESP32', 'SENSORS', 'MONITORING'] },
